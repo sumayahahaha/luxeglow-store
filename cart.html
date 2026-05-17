@@ -1,0 +1,55 @@
+<!-- Created by Sumaya Mohammed -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shopping Bag | LuxeGlow Makeup Store</title>
+  <meta name="description" content="LuxeGlow shopping bag with add, remove, quantity update, and total price display.">
+  <meta name="keywords" content="shopping bag, makeup cart, LuxeGlow checkout, beauty e-commerce">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header>
+  <div class="header-inner">
+    <div>
+      <div class="logo">Luxe<span>Glow</span></div>
+      <div class="tagline">Makeup • Skincare • Beauty Tools</div>
+    </div>
+    <div>Mini E-Commerce Website | Created by Sumaya Mohammed</div>
+  </div>
+</header>
+<nav>
+  <div class="nav-inner">
+    <a href="./index.html">Home</a>
+    <a href="./products.html">Shop</a>
+    <a href="./product.html">Product Detail</a>
+    <a href="./cart.html">Bag (<span id="cartCount">0</span>)</a>
+    <a href="./checkout.html">Checkout</a>
+    <a href="./marketing.html">Analytics & Marketing</a>
+  </div>
+</nav>
+
+<main class="container">
+  <div class="section-title">
+    <div>
+      <h2>Your Glam Bag</h2>
+      <p>Update product quantities, remove items, and view the total price.</p>
+    </div>
+  </div>
+
+  <section class="card">
+    <div id="cartItems"></div>
+    <h2 id="cartTotal">Total: AED 0</h2>
+    <button class="dark" onclick="clearCart()">Clear Bag</button>
+    <a class="btn gold" href="./checkout.html">Checkout</a>
+  </section>
+</main>
+
+<footer>
+  <p>Cart uses browser local storage for interactivity.</p>
+</footer>
+
+<script src="./script.js"></script>
+</body>
+</html>

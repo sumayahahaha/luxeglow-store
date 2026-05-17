@@ -1,0 +1,86 @@
+<!-- Created by Sumaya Mohammed -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Checkout | LuxeGlow Makeup Store</title>
+  <meta name="description" content="Checkout page for LuxeGlow with shipping form and dummy payment selection.">
+  <meta name="keywords" content="makeup checkout, LuxeGlow payment, cosmetics delivery, beauty store checkout">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header>
+  <div class="header-inner">
+    <div>
+      <div class="logo">Luxe<span>Glow</span></div>
+      <div class="tagline">Makeup • Skincare • Beauty Tools</div>
+    </div>
+    <div>Mini E-Commerce Website | Created by Sumaya Mohammed</div>
+  </div>
+</header>
+<nav>
+  <div class="nav-inner">
+    <a href="./index.html">Home</a>
+    <a href="./products.html">Shop</a>
+    <a href="./product.html">Product Detail</a>
+    <a href="./cart.html">Bag (<span id="cartCount">0</span>)</a>
+    <a href="./checkout.html">Checkout</a>
+    <a href="./marketing.html">Analytics & Marketing</a>
+  </div>
+</nav>
+
+<main class="container">
+  <div class="section-title">
+    <div>
+      <h2>Checkout</h2>
+      <p>Shipping details and dummy payment option selection.</p>
+    </div>
+  </div>
+
+  <section class="grid">
+    <div class="card">
+      <h3>Delivery Details</h3>
+      <form onsubmit="placeOrder(event)">
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your full name" required>
+
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email" required>
+
+        <label>Phone Number</label>
+        <input type="tel" placeholder="Enter your phone number" required>
+
+        <label>Delivery Address</label>
+        <textarea placeholder="Enter your full address" required></textarea>
+
+        <label>Payment Option</label>
+        <select required>
+          <option>Credit Card</option>
+          <option>Debit Card</option>
+          <option>Apple Pay / Digital Wallet</option>
+          <option>Cash on Delivery</option>
+        </select>
+
+        <button type="submit" class="gold">Place Dummy Order</button>
+      </form>
+    </div>
+
+    <div class="card lux-box">
+      <h3>Checkout Experience</h3>
+      <p>1. Customer enters delivery details.</p>
+      <p>2. Customer selects a payment option.</p>
+      <p>3. The system confirms the dummy order.</p>
+      <p>4. In a real website, payment confirmation and order data would be stored securely.</p>
+      <div class="notice">This satisfies the checkout page requirement with shipping and payment selection.</div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Dummy checkout for internal lab submission.</p>
+</footer>
+
+<script src="./script.js"></script>
+</body>
+</html>

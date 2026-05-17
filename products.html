@@ -1,0 +1,75 @@
+<!-- Created by Sumaya Mohammed -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shop Makeup Products | LuxeGlow Cosmetics</title>
+  <meta name="description" content="Browse LuxeGlow makeup products including lipstick, foundation, blush, mascara, gloss, skincare, and tools with filters.">
+  <meta name="keywords" content="makeup products, cosmetics, lipstick, foundation, blush, mascara, beauty store">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header>
+  <div class="header-inner">
+    <div>
+      <div class="logo">Luxe<span>Glow</span></div>
+      <div class="tagline">Makeup • Skincare • Beauty Tools</div>
+    </div>
+    <div>Mini E-Commerce Website | Created by Sumaya Mohammed</div>
+  </div>
+</header>
+<nav>
+  <div class="nav-inner">
+    <a href="./index.html">Home</a>
+    <a href="./products.html">Shop</a>
+    <a href="./product.html">Product Detail</a>
+    <a href="./cart.html">Bag (<span id="cartCount">0</span>)</a>
+    <a href="./checkout.html">Checkout</a>
+    <a href="./marketing.html">Analytics & Marketing</a>
+  </div>
+</nav>
+
+<main class="container">
+  <div class="section-title">
+    <div>
+      <h2>Product Listing Page</h2>
+      <p>Eight products, grid layout, search, category filter, and price filter.</p>
+    </div>
+  </div>
+
+  <section class="card">
+    <h3>Find Your Beauty Match</h3>
+    <div class="filters">
+      <div>
+        <label>Search</label>
+        <input type="text" id="searchBox" placeholder="Search lipstick, blush..." oninput="filterProducts()">
+      </div>
+      <div>
+        <label>Category</label>
+        <select id="categoryFilter" onchange="filterProducts()">
+          <option>All</option>
+          <option>Lips</option>
+          <option>Face</option>
+          <option>Eyes</option>
+          <option>Skincare</option>
+          <option>Tools</option>
+        </select>
+      </div>
+      <div>
+        <label>Maximum Price: <span id="priceLabel">AED 200</span></label>
+        <input type="range" id="priceFilter" min="50" max="200" value="200" onchange="filterProducts()">
+      </div>
+    </div>
+  </section>
+
+  <section class="grid" id="productGrid"></section>
+</main>
+
+<footer>
+  <p>Product listing includes filters and interactive Add to Bag buttons.</p>
+</footer>
+
+<script src="./script.js"></script>
+</body>
+</html>
